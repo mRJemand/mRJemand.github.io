@@ -1,0 +1,26 @@
+{
+    "name": "AlpenKit - Nützliche Online-Tools",
+    "short_name": "AlpenKit",
+    "description": "Eine Sammlung nützlicher Online-Tools: QR-Code Generator, Passwort-Tools, JSON Formatter",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#2E7D32",
+    "theme_color": "#2E7D32",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable any"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable any"
+        }
+    ],
+    "categories": ["productivity", "utilities", "tools"],
+    "lang": "de-DE"
+}
